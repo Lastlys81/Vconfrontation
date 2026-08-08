@@ -1,0 +1,9 @@
+name: Vcon
+version: 1.0
+main: me.Lastlys.vcon.Vcon
+api-version: 1.21
+author: Lastlys
+
+commands:
+  vcon:
+    description: Основная команда плагина
